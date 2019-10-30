@@ -1,0 +1,2 @@
+Welcome to the CompilerTestFramework wiki!
+This project is intended to use C++17 or later to build and compile the program but may work back in the is a demand. Right now I am targeting window with VC++ and clang compilers
